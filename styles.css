@@ -192,6 +192,10 @@ section h2 { font-size: clamp(1.7rem, 3.5vw, 2.5rem); margin-bottom: 22px; }
   transition: transform 0.35s ease;
 }
 
+.grid figure.square img {
+  aspect-ratio: 1 / 1;
+}
+
 .grid figure:hover img { transform: scale(1.04); }
 
 .grid figcaption {
